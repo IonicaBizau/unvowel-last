@@ -2,11 +2,11 @@
 
 You can see below the API reference of this module.
 
-### `UnvowelLast(input)`
+### `UnvowelLast(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Removes the last letter if it is a vowel.
 
 #### Params
-
 - **String** `input`: The input string.
 
 #### Return
